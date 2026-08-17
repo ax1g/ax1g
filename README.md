@@ -1,39 +1,43 @@
-<h1 align="center">Agx</h1>
+<h1>
+  <span style="color:#cba6f7">ax1g</span>
+  <span style="color:#585b70">//</span>
+  <span style="color:#6c7086">backend engineer</span>
+</h1>
 
-<p align="center">
-  Backend-focused Full-Stack Engineer • Python • FastAPI • PostgreSQL • React • Rust (Learning)
-</p>
+Building APIs that do real things. Python, FastAPI, PostgreSQL — currently learning Rust to go lower.
 
-<!-- Typing animation -->
-<div align="center">
-  <img 
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=cba6f7&center=true&vCenter=true&width=800&lines=Building+robust+backends...+%E2%9A%99%EF%B8%8F;Integrating+intelligent+agents...+%F0%9F%A4%96;When+life+gives+you+lemonade%2C+make+lemons...+%F0%9F%8D%8B" 
-    alt="Typing SVG" />
-</div>
+---
 
-<br>
+**What I work on**
 
-<!-- Tech stack – clean, coordinated tech badges -->
-<div align="center">
+| | |
+|---|---|
+| **Backends** | REST APIs, async pipelines, background jobs with FastAPI |
+| **Data** | ETL pipelines, analytics dashboards, financial data systems |
+| **Full-stack** | FastAPI + React/TypeScript, deployed end-to-end |
+| **Systems** | Omarchy/Linux tooling, QML plugins, CLI utilities |
 
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white&colorA=1e1e2e&colorB=cba6f7" alt="Python" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white&colorA=1e1e2e&colorB=89b4fa" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white&colorA=1e1e2e&colorB=89dceb" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB&colorA=1e1e2e&colorB=74c7ec" alt="React" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white&colorA=1e1e2e&colorB=b4befe" alt="Docker" />
+---
 
-</div>
+**What I'm building now**
 
-### Focus
-- **Robust Backends:** Architecting scalable APIs with Python and FastAPI.
-- **AI Integration:** Implementing practical LLM orchestration and basic AI layers into production apps.
-- **Data Engineering:** Wrangling, cleaning, and analyzing datasets using Pandas and NumPy.
-- **Relational Design:** Designing efficient schemas and query logic with PostgreSQL.
+> **[neco](https://github.com/ax1g/neco)** — Personal finance app with dashboard, reports, and PWA support.
+> FastAPI + React + PostgreSQL. Deployed and running.
 
-### Currently
-- 🦀 Diving deep into **Rust** for systems-level performance and tooling.
-- ⚡  Refining full-stack workflows bridging FastAPI backends with React frontends.
-- 🤝 Open to collaboration on open-source tools, backend architecture, or AI-driven projects.
+> **[npr_usd_analytics](https://github.com/ax1g/npr_usd_analytics)** — Forex analytics platform.
+> Async ETL from Nepal Rastra Bank API, FastAPI backend, Streamlit + Plotly dashboard.
 
-### Contact
-📧 [theankushgautam@gmail.com](mailto:theankushgautam@gmail.com)
+> **[rust-watchtower](https://github.com/ax1g/rust-watchtower)** — Learning Rust through a real API.
+> Axum + SQLx + PostgreSQL. Movie and series tracking.
+
+---
+
+**Stack**
+
+`python` · `fastapi` · `postgresql` · `react` · `typescript` · `rust` · `docker` · `linux`
+
+---
+
+**Find me**
+
+[github.com/ax1g](https://github.com/ax1g) · [ankushgautam.com.np](https://ankushgautam.com.np) · [theankushgautam@gmail.com](mailto:theankushgautam@gmail.com)
