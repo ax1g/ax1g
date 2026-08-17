@@ -32,8 +32,8 @@
 
 ### Currently
 - 🦀 Diving deep into **Rust** for systems-level performance and tooling.
-- ⚡ Refining full-stack workflows bridging FastAPI backends with React frontends.
+- ⚡  Refining full-stack workflows bridging FastAPI backends with React frontends.
 - 🤝 Open to collaboration on open-source tools, backend architecture, or AI-driven projects.
 
 ### Contact
-📧 [sudo.ax1g@gmail.com](mailto:sudo.ax1g@gmail.com)
+📧 [theankushgautam@gmail.com](mailto:theankushgautam@gmail.com)
