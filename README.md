@@ -1,39 +1,65 @@
+<p align="center">
+  <img src="./github-banner.png" alt="Agx GitHub Banner" width="100%" />
+</p>
+
 <h1 align="center">Agx</h1>
 
 <p align="center">
   Backend-focused Full-Stack Engineer • Python • FastAPI • PostgreSQL • React • Rust (Learning)
 </p>
 
-<!-- Typing animation -->
 <div align="center">
-  <img 
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=cba6f7&center=true&vCenter=true&width=800&lines=Building+robust+backends...+%E2%9A%99%EF%B8%8F;Integrating+intelligent+agents...+%F0%9F%A4%96;When+life+gives+you+lemonade%2C+make+lemons...+%F0%9F%8D%8B" 
-    alt="Typing SVG" />
+  <img
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&pause=1000&color=CBA6F7&center=true&vCenter=true&width=760&height=42&lines=Building+robust+backends...+%E2%9A%99%EF%B8%8F;Integrating+intelligent+agents...+%F0%9F%A4%96;When+life+gives+you+lemonade%2C+make+lemons...+%F0%9F%8D%8B"
+    alt="Typing SVG"
+  />
 </div>
-
-<br>
 
 <!-- Tech stack – clean, coordinated tech badges -->
 <div align="center">
 
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white&colorA=1e1e2e&colorB=cba6f7" alt="Python" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white&colorA=1e1e2e&colorB=89b4fa" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white&colorA=1e1e2e&colorB=89dceb" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB&colorA=1e1e2e&colorB=74c7ec" alt="React" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white&colorA=1e1e2e&colorB=b4befe" alt="Docker" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white&colorA=1e1e2e&colorB=3776AB" alt="Python" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white&colorA=1e1e2e&colorB=007A6F" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white&colorA=1e1e2e&colorB=336791" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB&colorA=1e1e2e&colorB=087EA4" alt="React" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white&colorA=1e1e2e&colorB=1D63ED" alt="Docker" />
 
 </div>
 
-### Focus
-- **Robust Backends:** Architecting scalable APIs with Python and FastAPI.
-- **AI Integration:** Implementing practical LLM orchestration and basic AI layers into production apps.
-- **Data Engineering:** Wrangling, cleaning, and analyzing datasets using Pandas and NumPy.
-- **Relational Design:** Designing efficient schemas and query logic with PostgreSQL.
+<br>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### Currently
-- 🦀 Diving deep into **Rust** for systems-level performance and tooling.
-- ⚡  Refining full-stack workflows bridging FastAPI backends with React frontends.
-- 🤝 Open to collaboration on open-source tools, backend architecture, or AI-driven projects.
+<p>— Focus</p>
 
-### Contact
-📧 [theankushgautam@gmail.com](mailto:theankushgautam@gmail.com)
+<ul>
+<li><strong>Robust Backends</strong> — Scalable APIs with Python and FastAPI.</li>
+<li><strong>AI Integration</strong> — Practical LLM orchestration and AI features.</li>
+<li><strong>Data Eng.</strong> — Wrangling and analysis with Pandas and NumPy.</li>
+<li><strong>Relational Design</strong> — Efficient PostgreSQL schemas and query logic.</li>
+</ul>
+
+</td>
+<td width="50%" valign="top">
+
+<p>— Currently</p>
+
+<ul>
+<li>🦀 Diving deeper into <strong>Rust</strong> for systems tooling and performance.</li>
+<li>👾 Refining <strong>FastAPI + React</strong> full-stack workflows.</li>
+<li>🤝 Open to open-source, backend, and AI-driven collaboration.</li>
+<li>📝 Documenting what I build and learn.</li>
+</ul>
+
+</td>
+</tr>
+</table>
+
+<p align="center">
+  <a href="mailto:theankushgautam@gmail.com">Email</a>
+  &nbsp;•&nbsp;
+  <a href="https://ankushgautam.com.np">Portfolio</a>
+  &nbsp;•&nbsp;
+  <a href="https://x.com/ax1g_">X / Twitter</a>
+</p>
