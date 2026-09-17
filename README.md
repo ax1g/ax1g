@@ -34,9 +34,9 @@
 <p>— Focus</p>
 
 <ul>
-<li><strong>Robust Backends</strong> — Scalable APIs with Python and FastAPI.</li>
-<li><strong>AI Integration</strong> — Practical LLM orchestration and AI features.</li>
-<li><strong>Data Eng.</strong> — Wrangling and analysis with Pandas and NumPy.</li>
+<li><strong>Robust Backends</strong> — Scalable APIs with Python and FastAPI.</li><br>
+<li><strong>AI Integration</strong> — Practical LLM orchestration and AI features.</li><br>
+<li><strong>Data Eng.</strong> — Wrangling and analysis with Pandas and NumPy.</li><br>
 <li><strong>Relational Design</strong> — Efficient PostgreSQL schemas and query logic.</li>
 </ul>
 
@@ -46,9 +46,9 @@
 <p>— Currently</p>
 
 <ul>
-<li>🦀 Diving deeper into <strong>Rust</strong> for systems tooling and performance.</li>
-<li>👾 Refining <strong>FastAPI + React</strong> full-stack workflows.</li>
-<li>🤝 Open to open-source, backend, and AI-driven collaboration.</li>
+<li>🦀 Diving deeper into <strong>Rust</strong> for systems tooling and performance.</li><br>
+<li>👾 Refining <strong>FastAPI + React</strong> full-stack workflows.</li><br>
+<li>🤝 Open to open-source, backend, and AI-driven collaboration.</li><br>
 <li>📝 Documenting what I build and learn.</li>
 </ul>
 
