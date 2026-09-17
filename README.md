@@ -47,7 +47,7 @@
 
 <ul>
 <li>🦀 Diving deeper into <strong>Rust</strong> for systems tooling and performance.</li><br>
-<li>👾 Refining <strong>FastAPI + React</strong> full-stack workflows.</li><br>
+<li>👾 Refining <strong>FastAPI + React</strong> full-stack workflows and practicing industry standards.</li><br>
 <li>🤝 Open to open-source, backend, and AI-driven collaboration.</li><br>
 <li>📝 Documenting what I build and learn.</li>
 </ul>
