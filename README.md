@@ -2,18 +2,9 @@
   <img src="./github-banner.png" alt="Agx GitHub Banner" width="100%" />
 </p>
 
-<h1 align="center">Agx</h1>
-
 <p align="center">
-  Backend-focused Full-Stack Engineer • Python • FastAPI • PostgreSQL • React • Rust (Learning)
+  Backend Engineer — Rust (Axum, SQLx, Tokio) & Python (FastAPI) on PostgreSQL.
 </p>
-
-<div align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&pause=1000&color=CBA6F7&center=true&vCenter=true&width=760&height=42&lines=Building+robust+backends...+%E2%9A%99%EF%B8%8F;Integrating+intelligent+agents...+%F0%9F%A4%96;When+life+gives+you+lemonade%2C+make+lemons...+%F0%9F%8D%8B"
-    alt="Typing SVG"
-  />
-</div>
 
 <!-- Tech stack – clean, coordinated tech badges -->
 <div align="center">
@@ -35,9 +26,8 @@
 
 <ul>
 <li><strong>Robust Backends</strong> — Scalable APIs with Python and FastAPI.</li><br>
-<li><strong>AI Integration</strong> — Practical LLM orchestration and AI features.</li><br>
-<li><strong>Data Eng.</strong> — Wrangling and analysis with Pandas and NumPy.</li><br>
 <li><strong>Relational Design</strong> — Efficient PostgreSQL schemas and query logic.</li>
+<li><strong>AI Integration</strong> — Practical LLM orchestration and AI features.</li><br>
 </ul>
 
 </td>
